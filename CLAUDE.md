@@ -35,6 +35,13 @@ Also update `llms.txt` when a program page is added or removed.
 - Prices appear only in session detail cards (and `programs.md` / JSON-LD for current
   sessions). **FAQ answers never quote a specific price**; they point to the program details.
 
+## Images and media
+
+- This is a public repo. **Strip all metadata (EXIF, GPS location, device info, XMP/iTXt) from
+  every photo or video before committing it.** Phone photos carry GPS coordinates that can reveal
+  a home address. Verify afterwards (e.g. `strings <file> | grep -iE "gps|exif|iphone"` returns
+  nothing).
+
 ## Conventions
 
 - Register links go to `https://countykidsclub.youthmodo.com/register`, with
