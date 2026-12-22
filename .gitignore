@@ -1,2 +1,48 @@
 .DS_Store
 content.html
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
+*.p12
+service-account*.json
+*-firebase-adminsdk-*.json
+*.tfstate*
+*.tfvars
+
+# Databases and dumps
+*.sqlite
+*.db
+*.dump
+
+# Local tool settings
+.claude/settings.local.json
+.vercel
+
+# --- public-repo-guard baseline (added 2026-12-22) ---
+!.env.sample
+!.env.template
+secrets.yml
+secrets.yaml
+.secrets/
+*.pfx
+*.jks
+*.keystore
+*.ppk
+id_rsa*
+id_ed25519*
+credentials.json
+client_secret*.json
+token.json
+.netrc
+.pypirc
+.terraform/
+*.sqlite3
+*.sql.gz
+.netlify
+*.log
+node_modules/
