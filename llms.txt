@@ -1,6 +1,6 @@
 # County Kids Club
 
-> Community-run, not-for-profit programs for kids in Prince Edward County, Ontario, Canada — movement and fitness, soccer, Open Gym, running events, and more.
+> Community-run, not-for-profit programs for kids in Prince Edward County, Ontario, Canada — movement and fitness, soccer, Open Gym, running events, STEM, chess, and more.
 
 ## Programs
 
@@ -15,6 +15,7 @@
 - [Open Gym](https://countykidsclub.com/programs/open-gym)
 - [Running Events](https://countykidsclub.com/programs/running-events)
 - [STEM & Robotics](https://countykidsclub.com/programs/stem)
+- [Chess Club & Special-interest Programs](https://countykidsclub.com/programs/special-interest)
 - [Donate](https://countykidsclub.com/donate.html)
 - [Code of Conduct](https://countykidsclub.com/code-of-conduct.html)
 - [Privacy Policy](https://countykidsclub.com/privacy.html)
